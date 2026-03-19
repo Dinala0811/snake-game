@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="title">
+          <h1>贪吃蛇</h1>
+          <p class="sub">方向键 / WASD 移动，空格暂停，R 重新开始</p>
+        </div>
+
+        <div class="panel">
+          <div class="stat">
+            <div class="label">分数</div>
+            <div class="value" id="score">0</div>
+          </div>
+          <div class="stat">
+            <div class="label">最高</div>
+            <div class="value" id="best">0</div>
+          </div>
+          <div class="stat">
+            <div class="label">速度</div>
+            <div class="value"><span id="speed">10</span> 格/秒</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="game">
+        <canvas id="canvas" width="560" height="560" aria-label="snake game"></canvas>
+        <div class="hint" id="hint" role="status" aria-live="polite"></div>
+      </section>
+
+      <footer class="bottom">
+        <button id="btnPause" class="btn" type="button">暂停/继续</button>
+        <button id="btnRestart" class="btn secondary" type="button">重新开始</button>
+      </footer>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+  </html>
+
